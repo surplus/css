@@ -1,0 +1,43 @@
+{
+	"name": "@surplus/css",
+	"version": "0.1.0",
+	"description": "CSS signal helpers for Surplus applications",
+	"main": "index.js",
+	"types": "index.d.ts",
+	"type": "module",
+	"files": [
+		"LICENSE.txt",
+		"index.js",
+		"index.d.ts"
+	],
+	"scripts": {
+		"format": "prettier -w .",
+		"lint": "pnpm lint:types && pnpm lint:format",
+		"lint:format": "prettier -c .",
+		"lint:types": "tsc --noEmit",
+		"build": "tsc",
+		"prepare": "pnpm lint && pnpm build"
+	},
+	"keywords": [
+		"surplus",
+		"framework",
+		"css",
+		"styles"
+	],
+	"homepage": "https://github.com/surplus/css",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/surplus/css.git"
+	},
+	"author": "Joshua Lee Junon (https://github.com/qix-)",
+	"license": "MIT",
+	"packageManager": "pnpm@10.14.0",
+	"devDependencies": {
+		"prettier": "^3.6.2",
+		"typescript": "^5.9.2",
+		"@surplus/types": "^0.1.1"
+	},
+	"peerDependencies": {
+		"@surplus/s": ">=1.1.0"
+	}
+}
